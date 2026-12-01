@@ -251,6 +251,7 @@ nav a.active{color:var(--bg);background:var(--accent)}
 .text-project .body{padding-top:30px}
 .project-desc{color:var(--muted);font-size:.84rem;line-height:1.65}
 .github-mark{width:16px;height:16px;object-fit:contain;display:inline-block;vertical-align:middle;filter:none!important}
+.linkedin-mark{color:#0a66c2;flex:0 0 16px}
 .btn .github-mark{margin-right:7px}
 .contributor-link{display:inline-flex;align-items:center;gap:8px;margin-top:2px;padding:7px 12px;border:1px solid rgba(255,255,255,.16);border-radius:30px;color:var(--muted);font-size:.76rem}
 .contributor-link:hover{color:#fff;border-color:rgba(255,255,255,.5)}
